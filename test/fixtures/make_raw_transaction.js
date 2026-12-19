@@ -15,6 +15,7 @@ const vout = 0;
     [inputs]: [{
       id: <Spending Transaction Id Hex String>
       vout: <Spending Transaction Output Index Number>
+      [witness]: [<Witness Stack Element Hex String>]
     }]
     outputs: [{
       [script]: <Output Script Hex String>
@@ -42,6 +43,7 @@ module.exports = ({inputs, outputs}) => {
       id: input.id,
       script: String(),
       vout: input.vout,
+      witness: input.witness,
     })),
     outputs: outputs.map(output => ({
       script: output.script || script,

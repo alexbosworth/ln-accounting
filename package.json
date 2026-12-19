@@ -12,16 +12,16 @@
     "url": "https://github.com/alexbosworth/ln-accounting/issues"
   },
   "dependencies": {
-    "@alexbosworth/blockchain": "5.0.0",
+    "@alexbosworth/blockchain": "6.0.0",
     "@alexbosworth/formulas": "1.5.0",
     "@json2csv/plainjs": "7.0.8",
     "async": "3.2.6",
-    "asyncjs-util": "1.2.12",
-    "ln-service": "61.1.0"
+    "asyncjs-util": "1.2.14",
+    "ln-service": "63.0.1"
   },
   "description": "lnd accounting reports",
   "devDependencies": {
-    "ln-docker-daemons": "9.1.0"
+    "ln-docker-daemons": "9.4.1"
   },
   "engines": {
     "node": ">=22"
@@ -49,5 +49,5 @@
     "integration-tests": "node --test 'test/integration/*.js'",
     "test": "node --experimental-test-coverage --test-coverage-exclude='test/**' --test-coverage-branches=100 --test-coverage-functions=100 --test-coverage-lines=100 --test 'test/!(fixtures|integration)/**/*.js'"
   },
-  "version": "11.0.1"
+  "version": "11.0.2"
 }
